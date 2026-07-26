@@ -1,3 +1,96 @@
+"""
+===============================================================================
+PROJECT: Medical Insurance Cost Prediction using Linear Regression
+===============================================================================
+
+Author: Hetansh Bhavsar
+
+Project Type:
+Supervised Machine Learning - Regression Analysis
+
+Project Description:
+This project predicts individual medical insurance charges using the
+Linear Regression algorithm. The objective is to understand how different
+personal and lifestyle factors influence insurance costs and to evaluate
+how feature engineering improves model performance.
+
+Project Workflow:
+
+1. Load the medical insurance dataset using Pandas.
+
+2. Perform Exploratory Data Analysis (EDA) by visualizing the relationship
+   between Body Mass Index (BMI) and medical insurance charges using
+   Seaborn scatter plots.
+
+3. Build a baseline Linear Regression model using the following features:
+      - Age
+      - Sex
+      - BMI
+      - Children
+      - Smoker
+
+4. Encode categorical variables (Sex and Smoker) into numerical values
+   so they can be used by the machine learning model.
+
+5. Split the dataset into Training (80%) and Testing (20%) datasets.
+
+6. Train a Linear Regression model and predict insurance charges for
+   unseen test data.
+
+7. Compare Actual vs Predicted values and visualize the predictions
+   using scatter plots.
+
+8. Evaluate model performance using:
+      - R² Score
+      - Adjusted R² Score
+
+9. Apply Feature Engineering by converting the 'Region' categorical
+   feature into numerical dummy variables using One-Hot Encoding.
+
+10. Retrain the model and compare its performance with the baseline model
+    to determine whether adding regional information improves prediction
+    accuracy.
+
+11. Create Interaction Features:
+        - Age × Smoker
+        - BMI × Smoker
+
+    These engineered features help the model learn whether smoking has
+    different effects depending on age or BMI.
+
+12. Train a third model using the interaction features and evaluate
+    its performance.
+
+13. Compare all models to determine which feature set provides the
+    best predictive performance.
+
+14. Detect Underfitting and Overfitting by comparing the R² Score
+    on the training dataset and testing dataset.
+
+Learning Objectives:
+- Data Preprocessing
+- Exploratory Data Analysis (EDA)
+- Data Visualization
+- Feature Engineering
+- One-Hot Encoding
+- Interaction Feature Creation
+- Linear Regression
+- Model Training and Prediction
+- Regression Evaluation Metrics
+- Model Comparison
+- Underfitting and Overfitting Analysis
+
+Libraries Used:
+- Pandas
+- NumPy
+- Seaborn
+- Matplotlib
+- Scikit-learn
+
+===============================================================================
+"""
+
+
 import pandas as pd
 import numpy as np
 import seaborn as sns

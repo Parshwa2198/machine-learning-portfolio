@@ -1,3 +1,66 @@
+"""
+===============================================================================
+                        HEART DISEASE PREDICTION USING
+             LOGISTIC REGRESSION AND K-NEAREST NEIGHBORS (KNN)
+
+Project     : Heart Disease Prediction
+Repository  : Machine Learning Portfolio
+Dataset     : UCI Heart Disease Dataset
+Language    : Python 3.x
+IDE         : PyCharm
+Libraries   : Pandas, NumPy, Scikit-learn
+
+-------------------------------------------------------------------------------
+Project Description
+-------------------------------------------------------------------------------
+Heart disease is one of the leading causes of death worldwide. Early prediction
+can help healthcare professionals identify high-risk patients and provide
+timely treatment.
+
+This project builds two supervised machine learning models to predict whether
+a patient is likely to have heart disease based on clinical attributes.
+
+The project compares the performance of:
+
+• Logistic Regression
+• K-Nearest Neighbors (KNN)
+
+The comparison is performed before and after feature standardization to
+demonstrate how scaling influences model performance.
+
+-------------------------------------------------------------------------------
+Project Workflow
+-------------------------------------------------------------------------------
+1. Import required libraries
+2. Load the Heart Disease dataset
+3. Perform Exploratory Data Inspection
+4. Separate Features and Target Variable
+5. Split the dataset into Training and Testing sets
+6. Train Logistic Regression model
+7. Evaluate Logistic Regression
+8. Standardize the dataset
+9. Retrain Logistic Regression
+10. Compare both Logistic Regression models
+11. Train K-Nearest Neighbors model
+12. Tune KNN using GridSearchCV
+13. Evaluate KNN performance
+14. Compare model performance
+
+-------------------------------------------------------------------------------
+Evaluation Metrics
+-------------------------------------------------------------------------------
+• Accuracy
+• Precision
+• Recall
+• F1 Score
+• Confusion Matrix
+• Classification Report
+
+===============================================================================
+"""
+
+
+
 import pandas as pd
 
 # Logistic Regression
